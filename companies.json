@@ -1,0 +1,20 @@
+[
+  {"name": "Anthropic", "source": "greenhouse", "board": "anthropic", "tags": ["Startup"]},
+  {"name": "Scale AI", "source": "greenhouse", "board": "scaleai", "tags": ["Startup"]},
+  {"name": "Together AI", "source": "greenhouse", "board": "togetherai", "tags": ["Startup"]},
+  {"name": "Decagon", "source": "ashby", "board": "decagon", "tags": ["Startup"]},
+  {"name": "Sierra", "source": "ashby", "board": "sierra", "tags": ["Startup"]},
+  {"name": "Cohere", "source": "ashby", "board": "cohere", "tags": ["Startup"]},
+  {"name": "Databricks", "source": "greenhouse", "board": "databricks", "tags": []},
+  {"name": "Notion", "source": "ashby", "board": "notion", "tags": []},
+  {"name": "Ramp", "source": "ashby", "board": "ramp", "tags": []},
+  {"name": "Figma", "source": "greenhouse", "board": "figma", "tags": []},
+  {"name": "Stripe", "source": "greenhouse", "board": "stripe", "tags": []},
+  {"name": "Zip", "source": "ashby", "board": "zip", "tags": ["Startup"]},
+  {"name": "Jane Street", "source": "greenhouse", "board": "janestreet", "tags": ["Quant"]},
+  {"name": "Jump Trading", "source": "greenhouse", "board": "jumptrading", "tags": ["Quant"]},
+  {"name": "IMC Trading", "source": "greenhouse", "board": "imc", "tags": ["Quant"]},
+  {"name": "DRW", "source": "greenhouse", "board": "drweng", "tags": ["Quant"]},
+  {"name": "Akuna Capital", "source": "greenhouse", "board": "akunacapital", "tags": ["Quant"]},
+  {"name": "Point72", "source": "greenhouse", "board": "point72", "tags": ["Quant"]}
+]

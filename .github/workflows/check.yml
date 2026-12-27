@@ -1,0 +1,37 @@
+name: Check for new roles
+on:
+  schedule:
+    - cron: "23 10 * * *" # every day, 10:23 UTC (6:23 am Eastern in summer, 5:23 in winter)
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: check
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test
+        run: python3 -m unittest -v
+      - name: Get earlier results
+        run: |
+          if git ls-remote --exit-code --heads origin results; then
+            git fetch --depth 1 origin results:refs/remotes/origin/results
+            git worktree add -B results out origin/results
+          else
+            git worktree add --orphan -b results out
+          fi
+      - name: Check the feeds
+        run: python3 checker.py out
+      - name: Save results
+        working-directory: out
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jobs.json latest.md
+          git commit -m "Results for $(date -u +%F)"
+          git push origin results
