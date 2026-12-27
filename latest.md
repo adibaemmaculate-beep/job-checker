@@ -1,0 +1,64 @@
+# 2026-12-27: 44 new, 44 open
+
+- **DRW**: [Discover DRW Trading](https://job-boards.greenhouse.io/drweng/jobs/8470757), Chicago, posted 2026-12-14
+- **Akuna Capital**: [Trading Sneak Peek Program: August 2027](https://www.akunacapital.com/careers/job/8011610/?gh_jid=8011610), Chicago, posted 2026-11-19
+- **Akuna Capital**: [Trading Sneak Peek Program: January 2027](https://www.akunacapital.com/careers/job/8011500/?gh_jid=8011500), Chicago, posted 2026-11-19
+- **Akuna Capital**: [Trading Sneak Peek Program: May 2027 (Reaching Women+)](https://www.akunacapital.com/careers/job/8011686/?gh_jid=8011686), Chicago, posted 2026-11-19
+- **Notion**: [Software Engineering Intern, Full Stack (Summer 2027)](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413), San Francisco, California, posted 2026-11-06
+- **Notion**: [Software Engineering Intern, iOS (Summer 2027)](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947), New York, New York, posted 2026-11-06
+- **Sierra**: [Research Intern](https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081), San Francisco, CA, posted 2026-10-31 (term not stated, check it)
+- **Scale AI**: [Machine Learning Research Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4735665005), New York, NY; San Francisco, CA, posted 2026-10-19
+- **Point72**: [2027 Summer Internship – Software Engineer](https://boards.greenhouse.io/point72/jobs/8885733002?gh_jid=8885733002), New York, NY, posted 2026-10-14
+- **IMC Trading**: [Machine Learning Engineer Intern - Summer 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101), New York, United States, posted 2026-10-08
+- **Stripe**: [High School Internship, Software Engineering (Summer 2027)](https://stripe.com/jobs/search?gh_jid=8241260), Seattle, San Francisco, posted 2026-09-30
+- **Ramp**: [Software Engineering Intern, Frontend](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74), New York, NY (HQ), posted 2026-09-24
+- **Ramp**: [Software Engineering Intern, Android](https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8), New York, NY (HQ), posted 2026-09-24
+- **Ramp**: [Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956), New York, NY (HQ), posted 2026-09-15
+- **Figma**: [Software Engineer Intern (Summer 2027)](https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004), San Francisco, CA • New York, NY, posted 2026-09-14
+- **Sierra**: [Software Engineer Intern, Agent (Summer 2027)](https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e), San Francisco, CA; New York, NY, posted 2026-08-31
+- **Stripe**: [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8128745), San Francisco, Seattle, New York City, posted 2026-08-31 (term not stated, check it)
+- **Notion**: [Software Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c), San Francisco, California; New York, New York, posted 2026-08-14
+- **Jane Street**: [IT Operations Engineer](https://www.janestreet.com/join-jane-street/apply/8641280002?gh_jid=8641280002), New York, New York, United States, posted 2026-07-22 (term not stated, check it)
+- **Jane Street**: [Windows Engineer](https://www.janestreet.com/join-jane-street/apply/8628843002?gh_jid=8628843002), New York, New York, United States, posted 2026-07-21 (term not stated, check it)
+- **Jane Street**: [Cybersecurity Engineer](https://www.janestreet.com/join-jane-street/apply/8632723002?gh_jid=8632723002), New York, New York, United States, posted 2026-07-15 (term not stated, check it)
+- **Jane Street**: [Linux Engineer](https://www.janestreet.com/join-jane-street/apply/8626260002?gh_jid=8626260002), New York, New York, United States, posted 2026-07-15 (term not stated, check it)
+- **Jane Street**: [Data Engineer](https://www.janestreet.com/join-jane-street/apply/8631973002?gh_jid=8631973002), New York, New York, United States, posted 2026-07-13 (term not stated, check it)
+- **DRW**: [Quantitative Research Intern](https://job-boards.greenhouse.io/drweng/jobs/7818540), Chicago, New York City, posted 2026-07-13
+- **Akuna Capital**: [Quantitative Development & Strategy Intern, Summer 2027](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481), Chicago, IL, posted 2026-07-13
+- **Jump Trading**: [Campus Data Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8002998), Chicago, posted 2026-07-08 (term not stated, check it)
+- **Jump Trading**: [Campus Systems Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8007788), Chicago, posted 2026-07-08 (term not stated, check it)
+- **Jane Street**: [Trading Desk Operations Engineer](https://www.janestreet.com/join-jane-street/apply/8621450002?gh_jid=8621450002), New York, New York, United States, posted 2026-07-07
+- **Jane Street**: [Machine Learning Engineer](https://www.janestreet.com/join-jane-street/apply/8611307002?gh_jid=8611307002), New York, New York, United States, posted 2026-07-06 (term not stated, check it)
+- **Jane Street**: [Machine Learning Researcher](https://www.janestreet.com/join-jane-street/apply/8384490002?gh_jid=8384490002), New York, New York, United States, posted 2026-07-06 (term not stated, check it)
+- **Jane Street**: [Quantitative Researcher](https://www.janestreet.com/join-jane-street/apply/8498547002?gh_jid=8498547002), New York, New York, United States, posted 2026-07-06 (term not stated, check it)
+- **Jane Street**: [Quantitative Trader](https://www.janestreet.com/join-jane-street/apply/8617344002?gh_jid=8617344002), New York, New York, United States, posted 2026-07-06 (term not stated, check it)
+- **Jane Street**: [Software Engineer](https://www.janestreet.com/join-jane-street/apply/8599644002?gh_jid=8599644002), New York, New York, United States, posted 2026-07-06 (term not stated, check it)
+- **IMC Trading**: [Deep Learning Research Intern - Summer 2027 - New York](https://job-boards.eu.greenhouse.io/imc/jobs/4907430101), New York, United States, posted 2026-07-01
+- **IMC Trading**: [Quantitative Research Intern (BS/MS) - Summer 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4907399101), Chicago, United States, posted 2026-07-01
+- **Ramp**: [Software Engineering Intern, Backend](https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04), New York, NY (HQ), posted 2026-04-09
+- **Point72**: [Quantitative Research Intern (NLP)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002), New York, posted 2025-05-31 (term not stated, check it)
+- **Point72**: [Machine Learning Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7302611002?gh_jid=7302611002), New York, posted 2024-08-15 (term not stated, check it)
+- **Point72**: [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/7586061002?gh_jid=7586061002), New York, posted 2024-08-15
+- **Point72**: [Quantitative Research Intern](https://boards.greenhouse.io/point72/jobs/7297667002?gh_jid=7297667002), New York, Seattle, posted 2024-08-15 (term not stated, check it)
+- **Point72**: [Quantitative Software Developer Intern](https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002), New York, posted 2024-08-15 (term not stated, check it)
+- **Point72**: [Summer 2027 Quantitative Research Internship](https://boards.greenhouse.io/point72/jobs/7297642002?gh_jid=7297642002), New York, posted 2024-08-15
+- **Databricks**: [Data Science Intern (2027 Start)](https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002), Mountain View, California; San Francisco, California, posted 2023-08-17
+- **Databricks**: [Software Engineering Intern (2027)](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002), Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada, posted 2023-08-04
+
+## US internships skipped as a different kind of role
+
+- Databricks: Product Design Intern (2027 Start)
+- Notion: Product Design Intern (Summer 2027)
+- Ramp: Risk Strategy Intern
+- Figma: Product Design Intern (2027)
+- Stripe: Finance & Strategy Intern
+- Stripe: Product Design Intern
+- Jane Street: Formal Methods Research and Development
+- Jane Street: Fundamental Research Analyst
+- Jane Street: Strategy and Product
+- Jane Street: Tools and Compilers Research and Development
+- IMC Trading: Research Analyst Intern - Summer 2027
+- DRW: Discover DRW Technology
+- Point72: 2027 Summer Internship - Fundamental Researcher, Canvas
+- Point72: 2027 Summer Internship - Investment Services
+- Point72: 2027 Summer Internship - Sector Analyst, Proprietary Research
