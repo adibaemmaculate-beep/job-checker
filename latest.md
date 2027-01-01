@@ -1,4 +1,4 @@
-# 2026-12-31: 0 new, 42 open
+# 2027-01-01: 0 new, 42 open
 
 
 ## US internships skipped as a different kind of role
